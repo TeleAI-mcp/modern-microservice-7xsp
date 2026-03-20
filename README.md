@@ -1,2 +1,3 @@
-# modern-microservice-7xsp
-A microservice architecture for modern development workflows
+# Modern Microservice 7Xsp
+
+A microservice architecture for modern development workflows.
